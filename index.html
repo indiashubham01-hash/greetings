@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Girlfriend Day, Muski ❤️ | Garima & Lalla</title>
+  <meta name="description" content="A romantic celebration for Garima Verma (Muski) from Lalla. Dedicated with love and Kaise Hua song." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="theme-midnight-black">
+  <!-- Interactive Canvas (Floating Hearts & Celestial Sparkles) -->
+  <canvas id="cosmic-canvas"></canvas>
+
+  <!-- Deep Dark Glows -->
+  <div class="nebula-glow nebula-primary"></div>
+  <div class="nebula-glow nebula-secondary"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar glass-header">
+    <div class="nav-brand">
+      <span class="sparkle-icon">❤️</span>
+      <span class="brand-text">MUSKI & LALLA</span>
+      <span class="brand-badge">AUG 1 • GF DAY</span>
+    </div>
+    
+    <div class="nav-controls">
+      <button id="music-btn" class="btn btn-glass btn-music-kaise-hua" title="Play Kaise Hua">
+        <i class="fa-solid fa-play" id="nav-music-icon"></i>
+        <span class="btn-text" id="nav-music-text">Kaise Hua 🎶</span>
+        <span class="sound-wave">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+      
+      <button id="open-customizer" class="btn btn-gold">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <span>Personalize</span>
+      </button>
+
+      <a href="#love-letter-section" class="btn btn-outline">
+        <i class="fa-solid fa-key"></i>
+        <span>Secret Letter</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Main Content Container -->
+  <main class="container main-content">
+    
+    <!-- Hero Header Banner -->
+    <header class="hero-header">
+      <div class="badge-pill">
+        <i class="fa-solid fa-heart"></i> Happy Girlfriend Day, My Muski ❤️
+      </div>
+      <h1 class="gradient-title">Garima Verma & Lalla</h1>
+      <p class="hero-subtitle">
+        "In every universe and across every timeline, Lalla's heart rests peacefully in your love. You are my greatest blessing, my Muski."
+      </p>
+    </header>
+
+    <!-- Main Greeting Card -->
+    <section class="card-section">
+      <div class="card-wrapper" id="greeting-card-wrapper">
+        <div class="glass-card main-greeting-card" id="greeting-card">
+          
+          <div class="card-corner corner-tl"></div>
+          <div class="card-corner corner-tr"></div>
+          <div class="card-corner corner-bl"></div>
+          <div class="card-corner corner-br"></div>
+
+          <div class="card-header-badge">
+            <span class="feather-symbol">✨</span>
+            <span class="badge-text">TO MY DEAREST MUSKI (GARIMA VERMA)</span>
+            <span class="feather-symbol">✨</span>
+          </div>
+
+          <!-- Featured Hand Connection Image (100% Fully Visible) -->
+          <div class="hero-connection-preview full-visibility-box">
+            <img src="/assets/holding_hands.jpg" alt="Holding Muski's Hand - my day" class="connection-hero-img full-fit-img" id="hero-card-img" />
+          </div>
+
+          <div class="card-recipient" id="card-recipient-display">
+            To My Dearest Muski (Garima Verma) ❤️
+          </div>
+
+          <div class="card-quote-wrapper">
+            <div class="quote-mark open">“</div>
+            <p class="greeting-message" id="card-message-display">
+              In every universe and across every cosmic realm, my soul finds its rest in you. Like divine love floating beyond time and gravity, holding your hand is my sacred blessing. Happy Girlfriend Day, my dearest Muski. ✨ eternal warmth, forever yours.
+            </p>
+            <div class="quote-mark close">”</div>
+          </div>
+
+          <div class="card-footer">
+            <div class="sender-info" id="card-sender-display">
+              <span class="sender-prefix">With all my love & soul,</span>
+              <span class="sender-name">Your Lalla</span>
+            </div>
+            <div class="divine-lotus-icon">💖</div>
+          </div>
+        </div>
+
+        <!-- Quick Action Buttons -->
+        <div class="card-actions">
+          <button id="copy-message-btn" class="action-btn" title="Copy Message Text">
+            <i class="fa-solid fa-copy"></i>
+            <span>Copy Text</span>
+          </button>
+          
+          <button id="download-card-btn" class="action-btn action-btn-primary" title="Export Card as Image">
+            <i class="fa-solid fa-download"></i>
+            <span>Download Card</span>
+          </button>
+          
+          <button id="share-link-btn" class="action-btn" title="Share Experience">
+            <i class="fa-solid fa-share-nodes"></i>
+            <span>Share Link</span>
+          </button>
+
+          <button id="toggle-particles-btn" class="action-btn" title="Toggle Floating Hearts">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span id="particle-speed-label">Floating Hearts: Active</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SYSTEMATIC ONE-BY-ONE MEMORY TIMELINE -->
+    <section class="systematic-timeline-section">
+      <div class="section-title-wrapper">
+        <span class="sub-title">📖 MUSKI & LALLA'S LOVE STORY</span>
+        <h2>Our Journey, Step by Step</h2>
+        <p>Every photo shown in 100% full view, celebrating Garima (Muski) and Lalla.</p>
+      </div>
+
+      <div class="timeline-container">
+        
+        <!-- Step 1: Hand Connection Photo -->
+        <article class="timeline-item">
+          <div class="timeline-number">01</div>
+          <div class="timeline-card glass-container">
+            <div class="timeline-photo-box">
+              <img src="/assets/holding_hands.jpg" alt="Holding Muski's Hand" class="timeline-img full-fit-img" />
+              <div class="timeline-overlay">
+                <button class="artwork-zoom-btn" data-img="/assets/holding_hands.jpg" data-title="01. Holding Muski's Hand">
+                  <i class="fa-solid fa-expand"></i> Full View
+                </button>
+                <button class="artwork-wallpaper-btn" data-img="/assets/holding_hands.jpg" data-title="Holding Muski's Hand">
+                  <i class="fa-solid fa-mobile-screen"></i> Phone Preview
+                </button>
+              </div>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-badge">✨ Moment 1 • Sacred Connection</span>
+              <h3>Holding Muski's Hand Forever</h3>
+              <blockquote class="timeline-quote">
+                "With every touch and every rudraksha bead, Lalla's heart belongs only to Muski. - my day ❤️"
+              </blockquote>
+              <p class="timeline-desc">
+                Holding your hand, my dearest Muski, brings a peace that words cannot describe. It is where Lalla feels at home.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Step 2: Girlfriend Portrait -->
+        <article class="timeline-item">
+          <div class="timeline-number">02</div>
+          <div class="timeline-card glass-container">
+            <div class="timeline-photo-box">
+              <img src="/assets/girlfriend_portrait.jpg" alt="Garima Verma (Muski) Laughing Portrait" class="timeline-img full-fit-img" />
+              <div class="timeline-overlay">
+                <button class="artwork-zoom-btn" data-img="/assets/girlfriend_portrait.jpg" data-title="02. My Muski's Smile">
+                  <i class="fa-solid fa-expand"></i> Full View
+                </button>
+                <button class="artwork-wallpaper-btn" data-img="/assets/girlfriend_portrait.jpg" data-title="My Muski's Smile">
+                  <i class="fa-solid fa-mobile-screen"></i> Phone Preview
+                </button>
+              </div>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-badge">💖 Moment 2 • My Sunshine</span>
+              <h3>My Muski's Radiant Laugh</h3>
+              <blockquote class="timeline-quote">
+                "Your laugh, Muski, is Lalla's absolute favorite sound in the whole world."
+              </blockquote>
+              <p class="timeline-desc">
+                Whenever Garima smiles like this, every worry in the universe fades away. Making you happy is Lalla's life mission.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Step 3: Standing Together Outdoors -->
+        <article class="timeline-item">
+          <div class="timeline-number">03</div>
+          <div class="timeline-card glass-container">
+            <div class="timeline-photo-box">
+              <img src="/assets/couple_outdoors.jpg" alt="Lalla & Muski Standing Together Outdoors" class="timeline-img full-fit-img" />
+              <div class="timeline-overlay">
+                <button class="artwork-zoom-btn" data-img="/assets/couple_outdoors.jpg" data-title="03. Lalla & Muski Together">
+                  <i class="fa-solid fa-expand"></i> Full View
+                </button>
+                <button class="artwork-wallpaper-btn" data-img="/assets/couple_outdoors.jpg" data-title="Lalla & Muski Together">
+                  <i class="fa-solid fa-mobile-screen"></i> Phone Preview
+                </button>
+              </div>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-badge">🌿 Moment 3 • Side by Side</span>
+              <h3>Lalla & Muski Side by Side</h3>
+              <blockquote class="timeline-quote">
+                "Blessed to stand beside my Muski, today, tomorrow, and forever."
+              </blockquote>
+              <p class="timeline-desc">
+                Under the open sky, standing right next to Garima, Lalla feels completely whole and blessed.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Step 4: Couch Moment -->
+        <article class="timeline-item">
+          <div class="timeline-number">04</div>
+          <div class="timeline-card glass-container">
+            <div class="timeline-photo-box">
+              <img src="/assets/couple_couch.jpg" alt="Lalla & Muski Quiet Moment" class="timeline-img full-fit-img" />
+              <div class="timeline-overlay">
+                <button class="artwork-zoom-btn" data-img="/assets/couple_couch.jpg" data-title="04. Sweet Comfort">
+                  <i class="fa-solid fa-expand"></i> Full View
+                </button>
+                <button class="artwork-wallpaper-btn" data-img="/assets/couple_couch.jpg" data-title="Sweet Comfort">
+                  <i class="fa-solid fa-mobile-screen"></i> Phone Preview
+                </button>
+              </div>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-badge">🛋️ Moment 4 • Peaceful Warmth</span>
+              <h3>Lalla's Favorite Place in the World</h3>
+              <blockquote class="timeline-quote">
+                "Wherever Muski is, is where Lalla always wants to be."
+              </blockquote>
+              <p class="timeline-desc">
+                Simple quiet moments sitting together and looking into Muski's eyes mean more to Lalla than anything else.
+              </p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- LOCAL HIGH QUALITY ROMANTIC MUSIC PLAYER: "KAISE HUA" (KABIR SINGH) -->
+    <section class="kaise-hua-music-section">
+      <div class="glass-container music-player-card">
+        <div class="player-header">
+          <span class="music-icon-glow">🎵</span>
+          <div>
+            <h3>"Kaise Hua" — Kabir Singh</h3>
+            <p class="player-subtitle">Dedicated with all my heart to my Muski • From Your Lalla ❤️</p>
+          </div>
+        </div>
+
+        <!-- Local HTML5 Audio Element -->
+        <div class="media-player-wrapper">
+          <audio id="kaise-hua-audio" src="/assets/kaise_hua.mp3" controls style="width: 100%; border-radius: 12px; background: #000;"></audio>
+        </div>
+
+        <div class="player-controls-row">
+          <button id="play-kaise-hua-1min" class="btn btn-gold btn-sm">
+            <i class="fa-solid fa-play"></i> Play Love Song ("Kaise hua tu itna zaroori...")
+          </button>
+          <span class="time-stamp-badge"><i class="fa-solid fa-heart"></i> Dedicated Love Track</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECRET PASSWORD-PROTECTED LOVE LETTER SECTION (PASSCODE: 2130) -->
+    <section class="wishes-section" id="love-letter-section">
+      <div class="glass-container love-letter-card">
+        <div class="wax-seal-badge"><i class="fa-solid fa-lock"></i> SEALED WITH PASSCODE (2130)</div>
+        
+        <!-- Locked Envelope Interface -->
+        <div id="letter-locked-view" class="letter-locked-box">
+          <div class="envelope-graphic">
+            <div class="envelope-heart-stamp">🔒</div>
+          </div>
+          
+          <h3>A Secret Sealed Love Letter for Muski</h3>
+          <p class="letter-lock-subtitle">
+            Lalla has sealed a private love letter for Garima Verma (Muski). To unlock and read this letter, enter your special birth date passcode:
+          </p>
+
+          <form id="passcode-form" class="passcode-input-group">
+            <div class="passcode-field">
+              <i class="fa-solid fa-key passcode-icon"></i>
+              <input type="password" id="passcode-input" placeholder="Enter Passcode (2130)..." required maxlength="10" autocomplete="off" />
+            </div>
+            <button type="submit" class="btn btn-gold btn-unlock-letter">
+              <i class="fa-solid fa-lock-open"></i> Unlock & Read Letter ❤️
+            </button>
+          </form>
+          
+          <div class="passcode-hint">
+            <i class="fa-solid fa-lightbulb"></i> <strong>Hint:</strong> Her & Lalla's birth date numbers combined (<strong>2130</strong>) ❤️
+          </div>
+          
+          <div id="passcode-error-msg" class="passcode-error" style="display:none;">
+            ❌ Incorrect Passcode! Hint: Try 2130 ❤️
+          </div>
+        </div>
+
+        <!-- Unlocked Parchment Letter Interface -->
+        <div id="letter-unlocked-view" class="parchment-letter-wrapper" style="display: none;">
+          <div class="unlocked-banner-header">
+            <div class="unlocked-banner">
+              <i class="fa-solid fa-heart-circle-check"></i> ✨ Passcode Verified! Unlocked for My Muski
+            </div>
+            <button id="relock-letter-btn" class="btn btn-outline btn-sm btn-relock" title="Lock Letter Again">
+              <i class="fa-solid fa-lock"></i> Re-Lock Letter
+            </button>
+          </div>
+
+          <div class="letter-header">
+            <div class="letter-to">Dearest Muski (Garima Verma),</div>
+            <div class="letter-date">August 1 • Girlfriend Day 2026</div>
+          </div>
+
+          <div class="letter-body-area">
+            <textarea id="letter-input-text" rows="7" class="handwritten-textarea">My Dearest Muski,
+
+From the moment I held your hand, I knew my heart would never belong to anyone else. Your laugh is my peace, your smile is my sunshine, and walking beside you is the greatest gift of my life. Thank you for being my girlfriend, my best friend, and my whole world.
+
+I promise to hold your hand through every joy, every storm, and every lifetime. Happy Girlfriend Day, my sweet Muski!</textarea>
+          </div>
+
+          <div class="letter-footer">
+            <div class="letter-signature">
+              <span>Forever & Always Yours,</span>
+              <span class="signature-name">Your Lalla ✒️</span>
+            </div>
+            
+            <div class="letter-action-btns">
+              <button id="send-letter-btn" class="btn btn-gold btn-seal-letter">
+                <i class="fa-solid fa-heart-circle-plus"></i> Post Letter to Archive ❤️
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Muski's Archive of Sealed Letters -->
+        <div class="posted-letters-archive" id="posted-letters-archive">
+          <h4><i class="fa-solid fa-box-archive"></i> Muski's Unlocked Love Letters Archive</h4>
+          <div class="letters-chip-container" id="letters-chip-container">
+            <!-- Dynamic posted letters will appear here -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ROMANTIC QUOTES & LOVE CALCULATOR SECTION -->
+    <section class="features-grid">
+      
+      <!-- Quotes Carousel -->
+      <div class="glass-container feature-card">
+        <h3><i class="fa-solid fa-heart"></i> Quotes for My Muski</h3>
+        <p class="feature-sub">Dedicated heartfelt words from Lalla.</p>
+        <div class="quote-carousel">
+          <blockquote id="carousel-quote-text">
+            "Garima, you are not just my girlfriend; you are my home, my Muski, and Lalla's answered prayer."
+          </blockquote>
+          <button id="next-quote-btn" class="btn btn-outline btn-sm">
+            <i class="fa-solid fa-heart-circle-plus"></i> Next Quote for Muski
+          </button>
+        </div>
+      </div>
+
+      <!-- Love Connection Calculator -->
+      <div class="glass-container feature-card">
+        <h3><i class="fa-solid fa-infinity"></i> Lalla & Muski Score</h3>
+        <p class="feature-sub">Soulmate harmony test.</p>
+        <div class="love-calc-form">
+          <input type="text" id="calc-name1" placeholder="Boyfriend" value="Lalla" />
+          <span class="heart-symbol">💖</span>
+          <input type="text" id="calc-name2" placeholder="Girlfriend" value="Muski (Garima Verma)" />
+          <button id="calc-btn" class="btn btn-glass btn-sm">Test Connection</button>
+        </div>
+        <div id="calc-result" class="calc-result-box">
+          <div class="score-number">100%</div>
+          <div class="score-text">Lalla & Muski share a Perfect Soulmate Connection Made in Heaven!</div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer glass-footer">
+    <div class="footer-content">
+      <p>Made with endless love by <strong>Lalla</strong> for <strong>Muski (Garima Verma)</strong> • Girlfriend Day 2026 ❤️</p>
+      <p class="footer-tagline">"Lalla ❤️ Muski • Holding Your Hand Through Every Lifetime"</p>
+    </div>
+  </footer>
+
+  <!-- Customizer Drawer Modal -->
+  <div class="modal-backdrop" id="customizer-modal">
+    <div class="modal-container glass-modal">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-pen-ruler"></i> Personalize Girlfriend Card</h3>
+        <button class="modal-close" id="close-customizer"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      
+      <div class="modal-body">
+        
+        <div class="form-group">
+          <label for="recipient-input"><i class="fa-solid fa-heart"></i> Recipient Name (Her Name)</label>
+          <input type="text" id="recipient-input" value="To My Dearest Muski (Garima Verma) ❤️" placeholder="Enter her name..." />
+        </div>
+
+        <div class="form-group">
+          <label for="message-input"><i class="fa-solid fa-envelope-open-text"></i> Personal Love Message</label>
+          <textarea id="message-input" rows="4">In every universe and across every cosmic realm, my soul finds its rest in you. Like divine love floating beyond time and gravity, holding your hand is my sacred blessing. Happy Girlfriend Day, my dearest Muski. ✨ eternal warmth, forever yours.</textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="sender-input"><i class="fa-solid fa-signature"></i> Your Name (Your Signature)</label>
+          <input type="text" id="sender-input" value="Your Lalla" placeholder="Your name..." />
+        </div>
+
+        <div class="form-group">
+          <label><i class="fa-solid fa-image"></i> Select Featured Card Photo</label>
+          <select id="hero-photo-select" class="custom-select">
+            <option value="/assets/holding_hands.jpg">Holding Muski's Hand ("- my day ❤️")</option>
+            <option value="/assets/girlfriend_portrait.jpg">My Muski's Laughing Portrait</option>
+            <option value="/assets/couple_outdoors.jpg">Lalla & Muski Standing Outdoors</option>
+            <option value="/assets/couple_couch.jpg">Sweet Couch Moment</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label><i class="fa-solid fa-font"></i> Card Typography Style</label>
+          <div class="font-options">
+            <button class="font-btn active" data-font="Cormorant Garamond">Cormorant (Romantic)</button>
+            <button class="font-btn" data-font="Great Vibes">Great Vibes (Calligraphy)</button>
+            <button class="font-btn" data-font="Cinzel">Cinzel (Classic)</button>
+            <button class="font-btn" data-font="Outfit">Outfit (Modern)</button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="modal-footer">
+        <button id="reset-card-btn" class="btn btn-outline">Reset Default</button>
+        <button id="save-card-btn" class="btn btn-gold">Apply Changes ❤️</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Phone Lockscreen Simulator Modal -->
+  <div class="modal-backdrop" id="wallpaper-modal">
+    <div class="modal-container phone-simulator-container">
+      <button class="modal-close phone-close-btn" id="close-wallpaper"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen" id="phone-screen-bg">
+          <div class="phone-lockscreen">
+            <div class="lockscreen-clock" id="lockscreen-clock">08:01</div>
+            <div class="lockscreen-date">Saturday, August 1 • Girlfriend Day</div>
+            
+            <div class="lockscreen-widget glass-card">
+              <div class="widget-icon">❤️</div>
+              <div class="widget-content">
+                <div class="widget-title">Lalla & Muski</div>
+                <div class="widget-text">"- my day ❤️" • Passcode: 2130</div>
+              </div>
+            </div>
+
+            <div class="phone-bottom-actions">
+              <div class="phone-icon-btn"><i class="fa-solid fa-flashlight"></i></div>
+              <div class="phone-icon-btn"><i class="fa-solid fa-camera"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wallpaper-info">
+        <h4 id="wallpaper-modal-title">Mobile Phone Preview</h4>
+        <p>This shows how your memory photo looks as a romantic smartphone lockscreen for Muski!</p>
+        <a id="wallpaper-download-link" href="#" download class="btn btn-gold btn-sm">
+          <i class="fa-solid fa-download"></i> Save Photo
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Image Zoom Modal -->
+  <div class="modal-backdrop" id="zoom-modal">
+    <div class="modal-container zoom-container">
+      <button class="modal-close" id="close-zoom"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="zoom-title">Lalla & Muski's Special Moment</h3>
+      <img id="zoom-img" src="" alt="Full view" class="zoom-full-img" />
+    </div>
+  </div>
+
+  <!-- Hidden Canvas for Exporting Custom Photo Card -->
+  <canvas id="export-canvas" width="1200" height="1200" style="display:none;"></canvas>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

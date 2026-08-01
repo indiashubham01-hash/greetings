@@ -1,0 +1,14 @@
+{
+  "name": "cosmic-girlfriend-day",
+  "version": "1.0.0",
+  "description": "Cosmic Eternal Love - Girlfriend Day 2026 Interactive Web Application",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
